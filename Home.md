@@ -1,14 +1,3 @@
-### LAB 2412 1
-
-# RAPPORT PROJET C
-
-TANKS BATTLE
-
-LAB 3040
-
-```
-GOUNOT Damien
-```
 # SUJET
 
 ```
@@ -103,47 +92,6 @@ Le joueur est initialisé comme étant un tank de niveau 2 afin de conserver un 
 Le joueur peut diriger son tank avec les touches fléchées, ou Z, Q, S, D, et tirer avec la barre d’espace.
 
 A noter que si titi est en liberté au cours de la partie, il cherchera à s’enfuir.
-
-
-# REPARTION DES TACHES
-
-Pour organiser un travail il faut au préalable identifier l’ensemble des tâches qui lui sont liées, les planifier
-et attribuer les responsabilités nécessaires à leur réalisation.
-Une bonne organisation (individuelle et en équipe) permet au projet d’avancer.
-
-Déléguer les différentes tâches dans un groupe permet de se libérer du temps pour solutionner les
-éventuels problèmes qui pourraient découler du projet. Cela fait partie des avantages du travail d’équipe.
-
-Comment avons-nous réparti le travail? Et à quel point cela influence notre efficacité?
-
-```
-Acteur principal Tâche Assistance
-```
-```
-Damien Load.c
-```
-```
-Jacky Spawn.c Damien
-```
-```
-Damien Controle.c Jacky
-```
-```
-Damien Tir.c Jacky
-```
-```
-Damien main.c Jacky
-```
-```
-Jacky generateur.c Damien
-```
-La supervision du travail individuel par les autres membres de l’équipe permet alors à chacun d'avoir une
-vision globale du projet et de son fonctionnement.
-
-Ainsi chaque personne est concernée et joue un rôle conséquent dans l'évolution du projet.
-
-De cette façon, la répartition du travail se justifie et permet au projet une avancée efficace et organisée.
-
 
 # FONCTIONS & ALGORITHMES
 
@@ -309,70 +257,3 @@ mode deux joueur (versus).
 Chaque joueur possèderait son propre titi qu’il devrait défendre face au joueur adverse. On pourrait
 même penser à une équipe de joueur vs une équipe d’IA, la collaboration entre les deux joueurs serait de
 mise pour espérer gagner la partie, nombreuses sont les possibilités d’intégration...
-
-
-# CONCLUSION
-
-Ce projet ambitieux clôture les deux années d’enseignement que nous avons eu en langage C, il
-reprend la quasi intégralité des concepts que nous avons étudiés, c’était un excellent défi personnel.
-
-Nous sommes fiers du travail que nous avons accompli et du livrable que nous vous fournissons.
-Le projet est bien évidemment perfectible, mais il faut savoir que la SDL est une notion totalement nouvelle
-
-# pour nous, le projet fût donc extrêmement formateur de ce côté-là.
-
-
-# ANNEXES
-
-```
-Figure 1 : Menu Principal
-```
-```
-Figure 2 : Mode Facile
-```
-
-Figure 3 : Mode Difficile
-
-```
-Figure 4 : map.txt
-```
-
-```
-Figure 5 : collisions.txt
-```
-Figure 6 : destruction.txt
-
-
-```
-Figure 7 : Ecran Défaite
-```
-Figure 8 : Ecran Victoire
-
-
-```
-Figure 12 : Ennemi de niveau 1
-```
-```
-Figure 12 : Ennemi de niveau 2
-```
-```
-Figure 12 : Ennemi de niveau 3
-```
-```
-Figure 13 : Sprite de l’Herbe
-```
-```
-Figure 14 : Sprite de l’Eau
-```
-```
-Figure 15 : Sprite d’un Pont
-```
-Figure 16 : Sprite d’un Mur de brique
-
-```
-Figure 17 : Sprite d’un rocher
-```
-```
-Figure 17 : Sprite d’un trou d’obus
-```
-
